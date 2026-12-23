@@ -26,6 +26,19 @@ This repository holds the **PDF lessons**. Each lesson explains one topic with s
 
 You do **not** need C, assembly or security experience. New to C? Start with Lesson 0.
 
+## Videos
+
+Watch the [**playlist**](https://www.youtube.com/playlist?list=PLHzH5LLCPxNo), or pick one:
+
+| Video | Length |
+|---|---|
+| [Start here: what the course is about](https://youtu.be/mspf7HvFT-g) | 1:51 |
+| [Lesson 0.1: Your first program](https://youtu.be/bb_sZMjkVX0) | 3:07 |
+| [Lesson 0.2: Operators and bit flags](https://youtu.be/oT-Axo4kdLM) | 2:50 |
+| [Lesson 0.3: Functions, arrays and the bug C will not stop](https://youtu.be/vdusFeyZ9dg) | 2:53 |
+
+More lessons follow.
+
 ## Lessons
 
 ### Phase 1: C and the Windows API
