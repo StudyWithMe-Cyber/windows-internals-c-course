@@ -4,7 +4,7 @@ Copyright (c) 2026 Study With Me Cyber
 
 ## Lessons
 
-The text and diagrams in the PDF files, and this repository's README, are licensed under the
+The text and diagrams in the PDF files, and this repository's README files, are licensed under the
 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
 
 - Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -14,7 +14,7 @@ Suggested credit: "Windows Internals & C" by Study With Me Cyber, https://github
 
 ## Example code
 
-The example programs and commands printed in the lessons are licensed under the MIT License:
+The example programs and commands printed in the lessons, and the files in `labs/` except its README, are licensed under the MIT License:
 
 MIT License
 

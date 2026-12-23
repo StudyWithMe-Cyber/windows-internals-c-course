@@ -7,7 +7,7 @@
 Your tool shows a red alert: *possible process injection*. Which memory was changed? What ran inside? Is it real?
 To answer that, you need to know what happens inside Windows. In this course you write the code yourself, watch what it does in memory, and learn to find it as a defender.
 
-This repository holds the **PDF lessons**. Each lesson explains one topic with small programs, diagrams, questions with full answers, and a lab. The videos appear step by step on the YouTube channel [**Study With Me Cyber**](https://www.youtube.com/@StudyWithMeCyber).
+This repository holds the **PDF lessons** and the [**lab code**](labs/README.md). Each lesson explains one topic with small programs, diagrams, questions with full answers, and a lab. The videos appear step by step on the YouTube channel [**Study With Me Cyber**](https://www.youtube.com/@StudyWithMeCyber).
 
 ## Who is it for?
 
@@ -69,7 +69,7 @@ More lessons follow.
 
 1. Watch the video if there is one, or start directly with the PDF.
 2. Stop at each question. Write down your answer **and your reasoning**, then read on.
-3. Type the lab program yourself, build it with your compiler, and say what it will print before you run it.
+3. Type the lab program yourself, build it with your compiler, and say what it will print before you run it. If it does not build, compare it with the file in [labs](labs/README.md).
 
 ## Quick start
 
@@ -77,7 +77,7 @@ More lessons follow.
 winget install --id BrechtSanders.WinLibs.POSIX.UCRT -e
 ```
 
-Open PowerShell again, save the first program of Lesson 0 as `hello.c`, and run:
+Open PowerShell again, save the first program of Lesson 0 as `hello.c`, or download [the lab version](labs/lesson00_c_basics/hello.c), and run:
 
 ```powershell
 gcc -Wall -Wextra hello.c -o hello.exe
@@ -97,6 +97,6 @@ Please [open an issue](https://github.com/StudyWithMe-Cyber/windows-internals-c-
 ## License
 
 - **Lessons (text and diagrams):** [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt them if you give credit, do not sell them, and use the same license.
-- **Example code inside the lessons:** MIT, so you can use it in your own programs.
+- **Example code in the lessons and in `labs/`:** MIT, so you can use it in your own programs.
 
 Details: [LICENSE.md](LICENSE.md). Windows is a trademark of Microsoft. This course is not connected with Microsoft.
