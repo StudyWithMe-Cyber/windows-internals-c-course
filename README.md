@@ -32,10 +32,9 @@ Watch the [**playlist**](https://www.youtube.com/playlist?list=PLHzH5LLCPxNo), o
 
 | Video | Length |
 |---|---|
-| [Start here: what the course is about](https://youtu.be/mspf7HvFT-g) | 1:51 |
-| [Lesson 0.1: Your first program](https://youtu.be/bb_sZMjkVX0) | 3:07 |
-| [Lesson 0.2: Operators and bit flags](https://youtu.be/oT-Axo4kdLM) | 2:50 |
-| [Lesson 0.3: Functions, arrays and the bug C will not stop](https://youtu.be/vdusFeyZ9dg) | 2:53 |
+| [Start here: what the course is about](https://youtu.be/arKoIpj57FE) | 1:24 |
+| [Lesson 0.1: Your first program, bytes and hex](https://youtu.be/b0eFlCQ7e98) | 10:06 |
+| [Lesson 0.2: Bit flags and access rights](https://youtu.be/uAi0TTpDiM0) | 8:45 |
 
 More lessons follow.
 
