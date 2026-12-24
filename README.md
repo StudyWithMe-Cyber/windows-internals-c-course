@@ -35,6 +35,7 @@ Watch the [**playlist**](https://www.youtube.com/playlist?list=PLHzH5LLCPxNo), o
 | [Start here: what the course is about](https://youtu.be/arKoIpj57FE) | 1:24 |
 | [Lesson 0.1: Your first program, bytes and hex](https://youtu.be/b0eFlCQ7e98) | 10:06 |
 | [Lesson 0.2: Bit flags and access rights](https://youtu.be/uAi0TTpDiM0) | 8:45 |
+| [Short: This photo is not a photo](https://youtube.com/shorts/Ot5rHwRGcCc) | 0:51 |
 
 More lessons follow.
 
