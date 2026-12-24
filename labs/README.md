@@ -6,7 +6,7 @@ You learn more if you type a program yourself first, and say what it will print.
 
 | Lesson | Programs | Shows |
 |---|---|---|
-| [0 C fundamentals](../phase-1/lesson-00-c-fundamentals.pdf) | [hello.c](lesson00_c_basics/hello.c), [flags.c](lesson00_c_basics/flags.c), [failed_logins.c](lesson00_c_basics/failed_logins.c) | Types and hex, bit flags, a loop with a function |
+| [0 C fundamentals](../phase-1/lesson-00-c-fundamentals.pdf) | [first.c](lesson00_c_basics/first.c), [hello.c](lesson00_c_basics/hello.c), [show_bits.c](lesson00_c_basics/show_bits.c), [flags.c](lesson00_c_basics/flags.c), [failed_logins.c](lesson00_c_basics/failed_logins.c) | Types and hex, bit flags, a loop with a function |
 | [1 Pointers](../phase-1/lesson-01-pointers.pdf) | [pointers.c](lesson01_pointers/pointers.c) | Reading and writing through a pointer |
 | [2 Structures and padding](../phase-1/lesson-02-structures-and-padding.pdf) | [layout.c](lesson02_structures/layout.c) | Sizes and offsets of structures |
 | [3 Stack and heap](../phase-1/lesson-03-stack-and-heap.pdf) | [memory.c](lesson03_stack_heap/memory.c) | Addresses on the stack and on the heap |
