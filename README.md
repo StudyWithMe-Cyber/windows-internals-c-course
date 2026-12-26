@@ -36,6 +36,8 @@ Watch the [**playlist**](https://www.youtube.com/playlist?list=PLHzH5LLCPxNo), o
 | [Lesson 0.1: Your first program, bytes and hex](https://youtu.be/b0eFlCQ7e98) | 10:06 |
 | [Lesson 0.2: Bit flags and access rights](https://youtu.be/uAi0TTpDiM0) | 8:45 |
 | [Short: This photo is not a photo](https://youtube.com/shorts/Ot5rHwRGcCc) | 0:51 |
+| [Lesson 1: Pointers](https://youtu.be/f0fFLf90KxY) | 11:15 |
+| [Short: Same address + 3, two results](https://youtube.com/shorts/jC_Qco-zenM) | 0:46 |
 
 More lessons follow.
 
