@@ -38,6 +38,8 @@ Watch the [**playlist**](https://www.youtube.com/playlist?list=PLHzH5LLCPxNo), o
 | [Short: This photo is not a photo](https://youtube.com/shorts/Ot5rHwRGcCc) | 0:51 |
 | [Lesson 1: Pointers](https://youtu.be/f0fFLf90KxY) | 11:15 |
 | [Short: Same address + 3, two results](https://youtube.com/shorts/jC_Qco-zenM) | 0:46 |
+| [Lesson 2: Structures and padding](https://youtu.be/DsADBa8mgVg) | 10:49 |
+| [Short: Same members, 24 or 16 bytes?](https://youtube.com/shorts/EjCmaI-kpkM) | 0:46 |
 
 More lessons follow.
 
